@@ -19,19 +19,9 @@ flowchart LR
 ## 🎮 Choisis un niveau
 
 <details>
-<summary><b>Niveau 1 : DevPortfolio</b></summary>
-
-Mon premier portfolio avec Git et GitHub. [Voir le code](https://github.com/aitelhajsalahkhawla1/DevPortfolio)
-</details>
 
 <details>
-<summary><b>Niveau 2 : TP01_NodeJS</b></summary>
-
-Mes premiers pas avec Node.js. [Voir le code](https://github.com/aitelhajsalahkhawla1/TP01_NodeJS)
-</details>
-
-<details>
-<summary><b>Niveau 3 : My-Portfolio</b></summary>
+<summary><b>Niveau 1 : My-Portfolio</b></summary>
 
 Mon portfolio personnel en TypeScript. [Voir le code](https://github.com/aitelhajsalahkhawla1/My-Portfolio)
 </details>
